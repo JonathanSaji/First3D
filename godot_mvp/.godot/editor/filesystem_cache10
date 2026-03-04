@@ -1,0 +1,17 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1772583181
+icon.svg::CompressedTexture2D::4488414067364091169::1772582534::1772582844::1::::<><><>0<>0<>c4ad8f264dd564bda959ec8fc4ec2b6e<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://scenes/::1772582735
+main.tscn::PackedScene::-1::1772582534::0::1::::<><><>0<>0<><>::res://scripts/player.gd
+::res://scripts/::1772582843
+player.gd::GDScript::2066212931100432261::1772582534::0::1::::<>CharacterBody3D<><>0<>0<><>::
+::res://Universal Animation Library[Standard]/::1772583181
+::res://Universal Animation Library[Standard]/Universal Animation Library[Standard]/::1772583181
+Godot_Setup.png::CompressedTexture2D::7837015015890208491::1772583181::1772583182::1::::<><><>0<>0<>a8ce3893858c3970272f137dacf2421a<>res://.godot/imported/Godot_Setup.png-3b77e6bbaf9f3ba0a378f907d94adfaf.ctex::
+License.txt::TextFile::-1::1772583181::0::1::::<><><>0<>0<><>::
+Unity_Setup.png::CompressedTexture2D::6690323217668303732::1772583181::1772583182::1::::<><><>0<>0<>9ee8629cef20c9d44593d31d0fe47278<>res://.godot/imported/Unity_Setup.png-604c08275f41c5eed9be51520c1820f3.ctex::
+Unreal_Setup.png::CompressedTexture2D::3657388493526890342::1772583181::1772583182::1::::<><><>0<>0<>8cbc2341f0c30de2f829f86eb16d1620<>res://.godot/imported/Unreal_Setup.png-58f9de969b9da26676f4d848da80d0d3.ctex::
+::res://Universal Animation Library[Standard]/Universal Animation Library[Standard]/Unity/::1772583181
+UAL1_Standard.fbx::PackedScene::5623714929876548372::1772583181::1772583185::1::::<><><>0<>0<>57d6eba0ad28695910e930e37ce73933<>res://.godot/imported/UAL1_Standard.fbx-edfdde7293f1ac1fb8f2cf7f123c88cc.scn::
+::res://Universal Animation Library[Standard]/Universal Animation Library[Standard]/Unreal-Godot/::1772583181
+UAL1_Standard.glb::PackedScene::4204921851719120587::1772583181::1772583187::1::::<><><>0<>0<>6cfabb03000869f467040f72472111a3<>res://.godot/imported/UAL1_Standard.glb-e491c500763067eebbabac74f75e5192.scn::

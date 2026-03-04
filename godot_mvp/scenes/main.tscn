@@ -1,6 +1,7 @@
-[gd_scene load_steps=10 format=3]
+[gd_scene format=3 uid="uid://c4ue1kl5s8s7a"]
 
-[ext_resource type="Script" path="res://scripts/player.gd" id="1_player"]
+[ext_resource type="Script" uid="uid://4o5hwhihd8fp" path="res://scripts/player.gd" id="1_player"]
+[ext_resource type="PackedScene" uid="uid://b055pir35204v" path="res://Universal Animation Library[Standard]/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb" id="2_0wfyh"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1"]
 
@@ -26,67 +27,71 @@ size = Vector3(2, 2, 2)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_player"]
 radius = 0.4
-height = 1.8
+height = 1.9508301
 
-[node name="Main" type="Node3D"]
+[node name="Main" type="Node3D" unique_id=1228472302]
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=728134970]
 environment = SubResource("Environment_1")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1285042416]
 transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 0, 10, 0)
 light_energy = 1.2
 shadow_enabled = true
 
-[node name="Floor" type="StaticBody3D" parent="."]
+[node name="Floor" type="StaticBody3D" parent="." unique_id=786351140]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor" unique_id=1769469516]
 mesh = SubResource("BoxMesh_floor")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=1868262683]
 shape = SubResource("BoxShape3D_floor")
 
-[node name="Box1" type="StaticBody3D" parent="."]
+[node name="Box1" type="StaticBody3D" parent="." unique_id=1572643220]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.25, -5)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Box1"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Box1" unique_id=132810315]
 mesh = SubResource("BoxMesh_box")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Box1"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Box1" unique_id=1402205680]
 shape = SubResource("BoxShape3D_box")
 
-[node name="Box2" type="StaticBody3D" parent="."]
+[node name="Box2" type="StaticBody3D" parent="." unique_id=198534588]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 1.25, -8)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Box2"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Box2" unique_id=812480554]
 mesh = SubResource("BoxMesh_box")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Box2"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Box2" unique_id=1996533043]
 shape = SubResource("BoxShape3D_box")
 
-[node name="Box3" type="StaticBody3D" parent="."]
+[node name="Box3" type="StaticBody3D" parent="." unique_id=1160297428]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 1.25, 3)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Box3"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Box3" unique_id=597284586]
 mesh = SubResource("BoxMesh_box")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Box3"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Box3" unique_id=1829093974]
 shape = SubResource("BoxShape3D_box")
 
-[node name="Player" type="CharacterBody3D" parent="."]
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1681682872]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 script = ExtResource("1_player")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Player"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1071076681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.075415134, 0.2372714)
 shape = SubResource("CapsuleShape3D_player")
 
-[node name="Camera3D" type="Camera3D" parent="Player"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+[node name="Camera3D" type="Camera3D" parent="Player" unique_id=1611829476]
+transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 1.8935761, 2.1231334)
 current = true
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="UAL1_Standard" parent="Player" unique_id=867724480 instance=ExtResource("2_0wfyh")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.009434402, -1.0193557, 0.20234543)
 
-[node name="Label" type="Label" parent="CanvasLayer"]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=594040172]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1295291091]
 offset_left = 10.0
 offset_top = 10.0
 offset_right = 600.0
