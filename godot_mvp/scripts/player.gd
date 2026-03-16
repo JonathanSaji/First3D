@@ -4,7 +4,8 @@ var SPEED = 5.0
 const JUMP_VELOCITY = 4.5
 const MOUSE_SENSITIVITY = 0.003
 
-@onready var camera: Camera3D = $Camera3D
+@onready var camera3d: Camera3D = $Camera3D
+@onready var camera1d: Camera3D = $Camera1D
 @onready var anim_player = $UAL1_Standard/AnimationPlayer
 
 func _ready():
@@ -16,8 +17,11 @@ func _unhandled_input(event):
 	# Mouse look
 	if event is InputEventMouseMotion and Input.get_mouse_mode() == Input.MOUSE_MODE_CAPTURED:
 		rotate_y(-event.relative.x * MOUSE_SENSITIVITY)
-		camera.rotate_x(-event.relative.y * MOUSE_SENSITIVITY)
-		camera.rotation.x = clamp(camera.rotation.x, -PI/4, PI/4)
+		camera3d.rotate_x(-event.relative.y * MOUSE_SENSITIVITY)
+		camera3d.rotation.x = clamp(camera3d.rotation.x, -PI/4, PI/4)
+		
+		camera1d.rotate_x(-event.relative.y * MOUSE_SENSITIVITY)
+		camera1d.rotation.x = clamp(camera1d.rotation.x, -PI/4, PI/4)
 	
 	# Release / recapture mouse
 	if event.is_action_pressed("ui_cancel"):
